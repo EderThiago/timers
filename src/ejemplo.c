@@ -5,12 +5,12 @@
 int valorADC;
 int duty;
 
-void setup(){
+int main(){
     adc_init();
     pwm_init(1, 8000000);
-}
-void loop(){
+
+while(1){
 valorADC=adc_read(1);
 duty=valorADC*100/4095;
-pwm(1, duty);
+pwm(1, duty);}
 }
